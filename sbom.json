@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-17T11:44:45Z",
+  "generated": "2026-12-24T12:05:37Z",
   "image": "wagtail",
   "tags": {
-    "pkg": {
+    "pkg-amd64": {
       "app_version": "8.0_1",
       "arch": "amd64",
-      "generated": "2026-12-17T11:42:00Z",
+      "generated": "2026-12-24T11:59:32Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1961,10 +1961,10 @@
         "total": 287
       }
     },
-    "pkg-latest": {
+    "pkg-latest-amd64": {
       "app_version": "8.1.1",
       "arch": "amd64",
-      "generated": "2026-12-15T15:40:34Z",
+      "generated": "2026-12-24T12:02:56Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2661,7 +2661,7 @@
               "MIT"
             ],
             "name": "libffi",
-            "version": "3.8.2"
+            "version": "3.8.3"
           },
           {
             "licenses": [
@@ -2677,7 +2677,7 @@
               "APACHE20"
             ],
             "name": "libglvnd",
-            "version": "1.7.0"
+            "version": "1.7.1"
           },
           {
             "licenses": [
@@ -2713,7 +2713,7 @@
               "GPLv3+"
             ],
             "name": "libimagequant",
-            "version": "4.4.1_8"
+            "version": "4.4.1_9"
           },
           {
             "licenses": [
@@ -2742,7 +2742,7 @@
               "MIT"
             ],
             "name": "libpciaccess",
-            "version": "0.19"
+            "version": "0.19.1"
           },
           {
             "licenses": [
@@ -2763,7 +2763,7 @@
               "LGPL20"
             ],
             "name": "librsvg2-rust",
-            "version": "2.63.4_1"
+            "version": "2.63.4_2"
           },
           {
             "licenses": [
@@ -3032,7 +3032,7 @@
               "BSD3CLAUSE"
             ],
             "name": "pcre2",
-            "version": "10.49_1"
+            "version": "10.50"
           },
           {
             "licenses": [
@@ -3096,7 +3096,7 @@
               "BSD3CLAUSE"
             ],
             "name": "py312-asgiref",
-            "version": "3.13.0"
+            "version": "3.14.0"
           },
           {
             "licenses": [
@@ -3243,7 +3243,7 @@
               "BSD3CLAUSE"
             ],
             "name": "py312-idna",
-            "version": "3.21"
+            "version": "3.22"
           },
           {
             "licenses": [
@@ -3336,7 +3336,7 @@
               "MIT"
             ],
             "name": "py312-pydantic-core",
-            "version": "2.50.5"
+            "version": "2.50.5_1"
           },
           {
             "licenses": [
@@ -3649,7 +3649,7 @@
           {
             "name": "asgiref",
             "purl": "",
-            "version": "3.13.0"
+            "version": "3.14.0"
           },
           {
             "name": "beautifulsoup4",
@@ -3754,7 +3754,7 @@
           {
             "name": "idna",
             "purl": "",
-            "version": "3.21"
+            "version": "3.22"
           },
           {
             "name": "laces",
