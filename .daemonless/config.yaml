@@ -4,6 +4,9 @@
 # Full reference: https://github.com/daemonless/dbuild
 
 build:
+  architectures:
+    - amd64
+    - aarch64
   pkg_name: py312-wagtail
   variants:
     - tag: pkg
