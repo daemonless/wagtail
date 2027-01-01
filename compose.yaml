@@ -3,7 +3,7 @@ name: wagtail
 x-daemonless:
   title: "Wagtail"
   icon: ":material-apps:"  # https://pictogrammers.com/library/mdi/ (material-) or https://simpleicons.org/ (simple-)
-  category: "Productivity"
+  category: "Productivity & Docs"
   description: "Wagtail is an open source content management system built on Django, with a strong community and commercial support. It's focused on user experience, and offers precise control for designers and developers."
   upstream_url: "https://github.com/wagtail/wagtail"
   web_url: "https://wagtail.org/"
